@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "If you use this software or benchmark, please cite it as below."
+title: "From Evidence to Intervention: Verification-First Agents for Scientific Hypothesis Generation — Code Supplement"
+abstract: "Cross-domain code supplement demonstrating a verification-first agentic workflow for scientific hypothesis generation. Implements deterministic stage-decomposed routing, structured data grounding with parameterized SQL, proposition-level claim verification (supported / unsupported / contradicted), feedback-guided revision, and terminal safe synthesis with graded abstention. Instantiated on a heterogeneous catalysis dataset to illustrate domain portability of the architecture described in the companion paper (MPCVD single-crystal diamond growth)."
+version: 1.0.0
+date-released: 2026-08-25
+license: MIT
+keywords:
+  - "verification-first"
+  - "agentic RAG"
+  - "claim verification"
+  - "scientific AI"
+  - "heterogeneous catalysis"
+  - "MPCVD diamond"
+  - "NeurIPS workshops"
+  - "reproducibility"
